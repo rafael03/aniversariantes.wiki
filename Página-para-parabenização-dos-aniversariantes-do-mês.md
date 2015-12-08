@@ -1,0 +1,1 @@
+Documentação deste plugin: [https://github.com/NUKnightLab/TimelineJS3](https://github.com/NUKnightLab/TimelineJS3)
